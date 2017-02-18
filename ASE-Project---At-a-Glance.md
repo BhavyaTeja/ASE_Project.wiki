@@ -2,6 +2,7 @@
 
 ## [Click here to view the Project Report](https://github.com/BhavyaTeja/ASE_Project/blob/master/Documentation/ProjectIncrement_1_Team15.pdf)
 
+The First increment of the project has mainly the Login & Register Functionalities with Firebase as the database. 
 
 The Screenshots for the Login Page: 
 
